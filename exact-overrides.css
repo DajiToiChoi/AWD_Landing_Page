@@ -238,3 +238,22 @@ body[data-page="nang-luc"] .standards-visual img{
 @media(max-width:650px){
   body[data-page="nang-luc"] .standards-visual{width:100%}
 }
+
+/* Preserve the full AWD cover artwork, including its title along the bottom. */
+.about figure{
+  height:auto;
+  aspect-ratio:1091 / 896;
+  background:#fff;
+}
+.about figure img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+/* Tighten the transition from featured partners to the expert section. */
+@media(min-width:981px){
+  .featured-partners{padding-bottom:38px}
+  .experts{padding-top:34px}
+}
