@@ -17,6 +17,7 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
 }));
 
 const consultForm = document.querySelector('#consult-form');
+document.querySelectorAll('.contact button span').forEach(icon => icon.remove());
 consultForm?.addEventListener('submit', event => {
   event.preventDefault();
   const form = event.currentTarget;

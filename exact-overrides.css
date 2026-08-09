@@ -209,3 +209,32 @@ body[data-page="dich-vu"] .detail-section .container.split > .media-card img{
 @media(max-width:650px){body[data-page="dich-vu"] .ims-section .ims-visual,body[data-page="dich-vu"] figure.media-card:has(img[src$="ims.jpg"]){width:min(100%,300px)}body[data-page="dich-vu"] .ims-section .ims-visual img,body[data-page="dich-vu"] figure.media-card:has(img[src$="ims.jpg"]) img{height:100%}.inline-wastes img{height:170px}}
 
 @media(min-width:981px){footer .footer-grid{transform:translateX(42px)}}
+
+/* Keep the hero calls to action clear of the statistics panel on wide screens. */
+@media(min-width:1180px){
+  .hero{min-height:780px}
+  .gallery{padding-bottom:38px}
+  .featured-partners{padding-top:42px}
+}
+
+/* Show the standards overview as a supporting visual, not a full-width banner. */
+body[data-page="nang-luc"] .standards-visual{
+  width:70%;
+  margin:25px auto 0;
+}
+body[data-page="nang-luc"] .standards-visual img{
+  display:block;
+  width:100%;
+  min-height:0;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+}
+
+/* The decorative character is hidden on every consultation form. */
+.contact form button span,
+.consultation-form button span{display:none}
+
+@media(max-width:650px){
+  body[data-page="nang-luc"] .standards-visual{width:100%}
+}

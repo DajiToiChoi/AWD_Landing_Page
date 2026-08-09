@@ -80,6 +80,7 @@ data["dich-vu"].content=data["dich-vu"].content.replace('<section class="detail-
 data["quy-trinh"].content=data["quy-trinh"].content.replace('<section class="detail-section"><div class="container split">','<section class="detail-section process-method"><div class="container split">');
 const current=data[pageKey];
 document.querySelector("main").innerHTML=current.hero+current.content+contact();
+document.querySelector(".consultation-form button span")?.remove();
 document.querySelector(".detail-contact")?.setAttribute("id","contact");
 document.querySelector("footer .footer-grid").innerHTML=`<div><a class="brand" href="${root}"><img src="${root}assets/seal-awd.jpg" alt="Logo AWD Việt Nam"><span><strong>awd</strong><small>VALUE SHARING</small></span></a><p>CÔNG TY TNHH AWD VIỆT NAM</p><p>Value Sharing – Chia sẻ Giá trị</p><p>Tư vấn – Đào tạo – Chuyển giao các giải pháp quản lý, cải tiến năng suất chất lượng.</p></div><div><h3>Liên kết</h3>${nav}</div><div><h3>Liên hệ</h3><a href="tel:0819861618">0819 861 618</a><a href="mailto:info@awdvietnam.com">info@awdvietnam.com</a><span>www.awdvietnam.com</span><span>Số 21 ngõ 142, Âu Cơ, P. Hồng Hà, Hà Nội</span></div>`;
 document.querySelector("footer .footer-grid .brand")?.setAttribute("href",`${root}index.html`);
